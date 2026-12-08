@@ -181,7 +181,7 @@ function OurMissionSection({ isSimplified }: { isSimplified: boolean }) {
 
 // ── Our Impact ───────────────────────────────────────────────────
 const STATS = [
-  { number: "15",     suffix: "+", label: "Years of Impact"          },
+  { number: "5",      suffix: "+", label: "Years of Impact"          },
   { number: "80",     suffix: "+", label: "Events Hosted"             },
   { number: "50",     suffix: "+", label: "Partner Organizations"     },
   { number: "10,000", suffix: "+", label: "Participants Engaged"      },
@@ -196,7 +196,7 @@ const BARS = [
 function OurImpactSection({ isSimplified }: { isSimplified: boolean }) {
   const stats = isSimplified
     ? [
-        { number: "15", suffix: "+", label: chineseCopy("年影响力") },
+        { number: "5", suffix: "+", label: chineseCopy("年影响力") },
         { number: "80", suffix: "+", label: chineseCopy("举办活动") },
         { number: "50", suffix: "+", label: chineseCopy("合作机构") },
         { number: "10,000", suffix: "+", label: chineseCopy("参与者") },
